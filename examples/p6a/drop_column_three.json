@@ -1,0 +1,149 @@
+{
+  "schema": "particle_sim_experiment_v1",
+  "profile": "sphere_contact_friction_v1",
+  "name": "P6a drop_column_three",
+  "coordinate_system": "right_handed_z_up_meters",
+  "timebase": {
+    "domain": "1",
+    "ticks_per_second": "1000"
+  },
+  "step_ticks": "1",
+  "total_steps": "2000",
+  "gravity": [
+    "0",
+    "0",
+    "-9.81"
+  ],
+  "escape_box": {
+    "min": [
+      "-2",
+      "-2",
+      "-2"
+    ],
+    "max": [
+      "2",
+      "2",
+      "2"
+    ]
+  },
+  "tracked_ids": [
+    "1",
+    "2",
+    "3"
+  ],
+  "particles": [
+    {
+      "id": "1",
+      "material": "1",
+      "mass": "1",
+      "radius": "0.125",
+      "position": [
+        "0",
+        "0",
+        "0.125"
+      ],
+      "velocity": [
+        "0",
+        "0",
+        "-0"
+      ]
+    },
+    {
+      "id": "2",
+      "material": "1",
+      "mass": "1",
+      "radius": "0.125",
+      "position": [
+        "0",
+        "0",
+        "0.37540000000000001"
+      ],
+      "velocity": [
+        "0",
+        "0",
+        "-0.20000000000000001"
+      ]
+    },
+    {
+      "id": "3",
+      "material": "1",
+      "mass": "1",
+      "radius": "0.125",
+      "position": [
+        "0",
+        "0",
+        "0.62580000000000002"
+      ],
+      "velocity": [
+        "0",
+        "0",
+        "-0.40000000000000002"
+      ]
+    }
+  ],
+  "planes": [
+    {
+      "id": "1",
+      "normal": [
+        "0",
+        "0",
+        "1"
+      ],
+      "offset": "0",
+      "restitution": "0",
+      "collector": "",
+      "capture_speed": "0"
+    }
+  ],
+  "contact": {
+    "law": "cold_unilateral_coulomb_plastic_0p1_v1",
+    "restitution": "0",
+    "friction": "0.7",
+    "sweeps": "64",
+    "constraint_capacity": "76",
+    "angular": [
+      {
+        "id": "1",
+        "omega": [
+          "0",
+          "0",
+          "0"
+        ],
+        "orientation": [
+          "1",
+          "0",
+          "0",
+          "0"
+        ]
+      },
+      {
+        "id": "2",
+        "omega": [
+          "0",
+          "0",
+          "0"
+        ],
+        "orientation": [
+          "1",
+          "0",
+          "0",
+          "0"
+        ]
+      },
+      {
+        "id": "3",
+        "omega": [
+          "0",
+          "0",
+          "0"
+        ],
+        "orientation": [
+          "1",
+          "0",
+          "0",
+          "0"
+        ]
+      }
+    ]
+  }
+}

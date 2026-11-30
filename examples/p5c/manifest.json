@@ -1,0 +1,146 @@
+{
+  "schema": "particle_sim_p5c_qualification_v1",
+  "limits": {
+    "bodies": 8,
+    "constraints": 76,
+    "sweeps": 64,
+    "dt_seconds": 0.001
+  },
+  "gates": {
+    "velocity_residual_mps": 1e-08,
+    "penetration_m": 1e-09,
+    "support_drift_m": 1e-09,
+    "support_speed_mps": 1e-08,
+    "quaternion_norm_error": 1e-10,
+    "scaled_energy_balance_error": 1e-08,
+    "analytical_error": 1e-08,
+    "max_command_seconds": 10
+  },
+  "rules": {
+    "required": "all declared required cases must complete with their checks; any failure blocks readiness",
+    "probe": "envelope measurement; only full-duration passing probes become qualified cases, atomic refusals remain unsupported and retain reproducers",
+    "repair": "qualification only; no solver, tolerance, capacity, timestep or law change"
+  },
+  "cases": [
+    {
+      "name": "tetra_original",
+      "kind": "support",
+      "tier": "required",
+      "steps": 10000,
+      "file": "tetra_original.json",
+      "sha256": "4bb57c63a0a2fd5b41239195fe85126c27f52b60180a51392398b6988443c733"
+    },
+    {
+      "name": "tetra_relabel",
+      "kind": "support",
+      "tier": "required",
+      "steps": 10000,
+      "file": "tetra_relabel.json",
+      "sha256": "90c6b24e6b48b338ff3181826d1a8742cf162349807f74951db2b8e514dc528f"
+    },
+    {
+      "name": "tetra_rotate_90",
+      "kind": "support",
+      "tier": "required",
+      "steps": 10000,
+      "file": "tetra_rotate_90.json",
+      "sha256": "dd15d38e4b76888bde295ae5bee3d281757a334953c644eaaee1da1ac94e9850"
+    },
+    {
+      "name": "tetra_rotate_0p37",
+      "kind": "support",
+      "tier": "probe",
+      "steps": 10000,
+      "file": "tetra_rotate_0p37.json",
+      "sha256": "a71d3c9c8d6f49819c0373c76827b05f52cf41abdec51ff91b25953886f1cdb6"
+    },
+    {
+      "name": "column_three",
+      "kind": "support",
+      "tier": "required",
+      "steps": 10000,
+      "file": "column_three.json",
+      "sha256": "69f8f4844b3d5935155051cc41ad725fc7642cce62d6dab762eded6f58051c60"
+    },
+    {
+      "name": "triangular_three",
+      "kind": "support",
+      "tier": "required",
+      "steps": 10000,
+      "file": "triangular_three.json",
+      "sha256": "5df7849e96a46342968906ed242a3a207fb0883817fb30945e7e08bc3631ee71"
+    },
+    {
+      "name": "asymmetric_two_columns",
+      "kind": "support",
+      "tier": "required",
+      "steps": 10000,
+      "file": "asymmetric_two_columns.json",
+      "sha256": "9ae713d347459265510d824403693368bfbe47bf9f7c4fdfd4ab0a6321561ad7"
+    },
+    {
+      "name": "mixed_radius_column",
+      "kind": "support",
+      "tier": "required",
+      "steps": 10000,
+      "file": "mixed_radius_column.json",
+      "sha256": "c07c54d159e0f1285990f6d2e427d6a46d05d380278888c70a81ec3cc2e366f3"
+    },
+    {
+      "name": "two_tetra_eight",
+      "kind": "support",
+      "tier": "required",
+      "steps": 2000,
+      "file": "two_tetra_eight.json",
+      "sha256": "5b63a6e821116f276650bb82bf43dee5178d23bf03bd839a1cfc47d00234c7ae"
+    },
+    {
+      "name": "tetra_top_down_kick",
+      "kind": "support_after_kick",
+      "tier": "required",
+      "steps": 10000,
+      "file": "tetra_top_down_kick.json",
+      "sha256": "30e55d0f124b237dc2b3bffc12958a1e4db2b4bc892598e861fdb37fa9f83fb2"
+    },
+    {
+      "name": "lossy_floor_settling",
+      "kind": "settling",
+      "tier": "required",
+      "steps": 10000,
+      "file": "lossy_floor_settling.json",
+      "sha256": "36332ba4b96ea3bbf31dfde689c630aeb0c5468b373b359b4d525984145572e8"
+    },
+    {
+      "name": "floor_velocity_kick",
+      "kind": "rolling_velocity",
+      "tier": "required",
+      "steps": 10000,
+      "file": "floor_velocity_kick.json",
+      "sha256": "ee2c092fbd2942b944122adcbe48a24a4d6ba6120e625001915cd366d68b8f53"
+    },
+    {
+      "name": "floor_spin_kick",
+      "kind": "rolling_spin",
+      "tier": "required",
+      "steps": 10000,
+      "file": "floor_spin_kick.json",
+      "sha256": "532c94d44e5c47eacd0430d970e6d7af8270a6208605afb03cca6554362c86ce"
+    },
+    {
+      "name": "tetra_unequal_mass",
+      "kind": "support",
+      "tier": "probe",
+      "steps": 10000,
+      "file": "tetra_unequal_mass.json",
+      "sha256": "caa984b63f588923e88a936ba671eedd167407d379bb5791cfc98313f10a8724"
+    },
+    {
+      "name": "tetra_low_friction",
+      "kind": "support",
+      "tier": "probe",
+      "steps": 10000,
+      "file": "tetra_low_friction.json",
+      "sha256": "0ae5e916aedf2a497ef6c2487cd2c2ad6762bf053fb8b67de553a4966dde2b81"
+    }
+  ]
+}

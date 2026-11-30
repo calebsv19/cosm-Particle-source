@@ -1,0 +1,105 @@
+{
+  "schema": "particle_sim_experiment_v1",
+  "profile": "sphere_contact_friction_v1",
+  "name": "P6a gap_oblique_frictionless",
+  "coordinate_system": "right_handed_z_up_meters",
+  "timebase": {
+    "domain": "1",
+    "ticks_per_second": "1000"
+  },
+  "step_ticks": "1",
+  "total_steps": "4",
+  "gravity": [
+    "0",
+    "0",
+    "0"
+  ],
+  "escape_box": {
+    "min": [
+      "-2",
+      "-2",
+      "-2"
+    ],
+    "max": [
+      "2",
+      "2",
+      "2"
+    ]
+  },
+  "tracked_ids": [
+    "1",
+    "2"
+  ],
+  "particles": [
+    {
+      "id": "1",
+      "material": "1",
+      "mass": "1",
+      "radius": "0.125",
+      "position": [
+        "-0.12520000000000001",
+        "0",
+        "0"
+      ],
+      "velocity": [
+        "1",
+        "0.29999999999999999",
+        "0"
+      ]
+    },
+    {
+      "id": "2",
+      "material": "1",
+      "mass": "1",
+      "radius": "0.125",
+      "position": [
+        "0.12520000000000001",
+        "0.02",
+        "0"
+      ],
+      "velocity": [
+        "-1",
+        "0",
+        "0"
+      ]
+    }
+  ],
+  "planes": [],
+  "contact": {
+    "law": "cold_unilateral_coulomb_plastic_0p1_v1",
+    "restitution": "0.5",
+    "friction": "0",
+    "sweeps": "64",
+    "constraint_capacity": "76",
+    "angular": [
+      {
+        "id": "1",
+        "omega": [
+          "0",
+          "0",
+          "0"
+        ],
+        "orientation": [
+          "1",
+          "0",
+          "0",
+          "0"
+        ]
+      },
+      {
+        "id": "2",
+        "omega": [
+          "0",
+          "0",
+          "0"
+        ],
+        "orientation": [
+          "1",
+          "0",
+          "0",
+          "0"
+        ]
+      }
+    ]
+  }
+}

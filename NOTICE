@@ -1,0 +1,20 @@
+Particle
+Copyright (c) 2026 Caleb S. V.
+
+The first-party Particle source in this distribution is licensed under the
+Apache License, Version 2.0. See LICENSE for the full terms.
+
+The standalone source build uses the separately packaged Collide contact
+export and the pinned CodeWork Shared Libraries (fabriC). The Collide export
+includes its own LICENSE and NOTICE. fabriC uses Apache-2.0 for its
+first-party code. Keep the upstream terms and notices with any distributed
+fabriC files.
+
+The pinned fabriC source includes cJSON, copyright (c) 2009-2017 Dave Gamble
+and cJSON contributors, under the MIT License. Font licenses and other
+third-party notices are recorded in the upstream fabriC NOTICE and source.
+FabriC revision: ba91a3b4f5f0df4f980af5541c99b6a0328b8255
+https://github.com/calebsv19/cosm-fabriC/blob/ba91a3b4f5f0df4f980af5541c99b6a0328b8255/NOTICE
+
+SDL2, SDL2_ttf, Vulkan, MoltenVK, and the Vulkan validation layer are
+separate native dependencies. Their respective upstream terms apply.

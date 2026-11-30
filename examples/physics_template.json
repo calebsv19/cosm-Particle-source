@@ -1,0 +1,134 @@
+{
+  "schema": "particle_sim_experiment_v1",
+  "profile": "stokes_analytic_v1",
+  "name": "PhysicsSim airflow collector",
+  "coordinate_system": "right_handed_z_up_meters",
+  "timebase": {
+    "domain": "1",
+    "ticks_per_second": "100"
+  },
+  "step_ticks": "1",
+  "total_steps": "600",
+  "particles": [
+    {
+      "id": "1",
+      "material": "1",
+      "mass": "9.4247779607693797e-7",
+      "radius": "1e-6",
+      "position": [
+        "0.4",
+        "0.5",
+        "0.8"
+      ],
+      "velocity": [
+        "0",
+        "0",
+        "0"
+      ]
+    }
+  ],
+  "gravity": [
+    "0",
+    "0",
+    "-0.2"
+  ],
+  "escape_box": {
+    "min": [
+      "0",
+      "0",
+      "0"
+    ],
+    "max": [
+      "1.95",
+      "2",
+      "2"
+    ]
+  },
+  "tracked_ids": [
+    "1"
+  ],
+  "planes": [
+    {
+      "id": "1",
+      "normal": [
+        "0",
+        "0",
+        "1"
+      ],
+      "offset": "0",
+      "restitution": "0.5",
+      "collector": "floor",
+      "capture_speed": "10"
+    }
+  ],
+  "airflow": {
+    "schema": "particle_sim_analytic_airflow_v1",
+    "law": "stokes_low_re_v1",
+    "viscosity": "0.001",
+    "density": "0.000001",
+    "origin": [
+      "0",
+      "0",
+      "0"
+    ],
+    "rotation": [
+      [
+        "1",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "1",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "1"
+      ]
+    ],
+    "gradient": [
+      [
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0"
+      ]
+    ],
+    "support": {
+      "min": [
+        "-1000",
+        "-1000",
+        "-1000"
+      ],
+      "max": [
+        "1000",
+        "1000",
+        "1000"
+      ]
+    },
+    "solids": [],
+    "sampling": "hold",
+    "knots": [
+      {
+        "ticks": "0",
+        "velocity": [
+          "0.1",
+          "0",
+          "0"
+        ]
+      }
+    ],
+    "until_ticks": "600"
+  }
+}

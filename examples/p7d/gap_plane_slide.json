@@ -1,0 +1,87 @@
+{
+  "schema": "particle_sim_experiment_v1",
+  "profile": "sphere_contact_friction_v1",
+  "name": "P7a gap_plane_slide",
+  "coordinate_system": "right_handed_z_up_meters",
+  "timebase": {
+    "domain": "1",
+    "ticks_per_second": "1000"
+  },
+  "step_ticks": "1",
+  "total_steps": "4",
+  "gravity": [
+    "0",
+    "0",
+    "0"
+  ],
+  "escape_box": {
+    "min": [
+      "-10",
+      "-10",
+      "-10"
+    ],
+    "max": [
+      "10",
+      "10",
+      "10"
+    ]
+  },
+  "tracked_ids": [
+    "1"
+  ],
+  "particles": [
+    {
+      "id": "1",
+      "material": "1",
+      "mass": "1",
+      "radius": "0.125",
+      "position": [
+        "-0.0004",
+        "0",
+        "0"
+      ],
+      "velocity": [
+        "1",
+        "0.3",
+        "0"
+      ]
+    }
+  ],
+  "planes": [
+    {
+      "id": "1",
+      "normal": [
+        "-1",
+        "0",
+        "0"
+      ],
+      "offset": "-0.125",
+      "restitution": "0.5",
+      "collector": "",
+      "capture_speed": "0"
+    }
+  ],
+  "contact": {
+    "law": "cold_unilateral_coulomb_plastic_0p1_v1",
+    "restitution": "0.5",
+    "friction": "0.8",
+    "sweeps": "64",
+    "constraint_capacity": "76",
+    "angular": [
+      {
+        "id": "1",
+        "omega": [
+          "0",
+          "0",
+          "0"
+        ],
+        "orientation": [
+          "1",
+          "0",
+          "0",
+          "0"
+        ]
+      }
+    ]
+  }
+}

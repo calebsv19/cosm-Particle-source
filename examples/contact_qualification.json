@@ -1,0 +1,90 @@
+{
+  "schema": "particle_sim_p5b_qualification_v1",
+  "law": "cold_unilateral_coulomb_plastic_0p1_v1",
+  "bounds": {
+    "spheres": 8,
+    "constraints": 76,
+    "sweeps": 64,
+    "dt_seconds": 0.001
+  },
+  "gates": {
+    "normal_and_tangent_residual_mps": 1e-08,
+    "penetration_m": 1e-09,
+    "support_drift_m": 1e-09,
+    "reference_relative_error": 1e-08,
+    "momentum_relative_error": 1e-08,
+    "quaternion_norm_error": 1e-10,
+    "native_seconds_per_batch_ceiling": 10,
+    "conservative_owned_bytes_ceiling": 67108864
+  },
+  "cases": [
+    {
+      "name": "equal_mass_elastic",
+      "steps": 1,
+      "check": "analytical exchange, free momentum and energy"
+    },
+    {
+      "name": "unequal_mass_lossy",
+      "steps": 1,
+      "check": "analytical normal velocities and energy loss"
+    },
+    {
+      "name": "oblique_spin",
+      "steps": 1,
+      "check": "analytical slip impulse, linear/angular momentum and loss"
+    },
+    {
+      "name": "simultaneous_three",
+      "steps": 1,
+      "check": "coupled inelastic stop, momentum and non-creation"
+    },
+    {
+      "name": "corner_support",
+      "steps": 10000,
+      "check": "two-plane support, drift and reaction impulse"
+    },
+    {
+      "name": "incline_roll",
+      "steps": 1000,
+      "check": "5/7 tangential acceleration, spin and semi-implicit displacement"
+    },
+    {
+      "name": "lossy_settling",
+      "steps": 10000,
+      "check": "floor settling, bounded drift and final rest"
+    },
+    {
+      "name": "column_three",
+      "steps": 2000,
+      "check": "support, weight reactions, drift and restart"
+    },
+    {
+      "name": "triangular_three",
+      "steps": 2000,
+      "check": "two floor spheres and one supported upper sphere; bounded pile-like reference"
+    },
+    {
+      "name": "tetrahedral_four",
+      "steps": 2000,
+      "check": "coupled single-point support, unchanged residual/penetration/drift/energy gates and complete restart for2000 steps"
+    },
+    {
+      "name": "maximum_eight",
+      "steps": 300,
+      "check": "76 slots, trajectory rollover and complete restart"
+    }
+  ],
+  "ordering": "same stable identities with body/plane storage permutation in native seam; symmetry-equivalent ID relabel references only, no universal relabel invariance claim",
+  "budgets": "successful simple-contact 1/8/64 sweep parity; coupled low-budget refusal; no adaptive timestep or relaxed residuals",
+  "refusals": [
+    "insufficient constraint capacity",
+    "ninth sphere",
+    "coupled insufficient convergence",
+    "uncertified oblique arrival",
+    "elastic gravity energy creation"
+  ],
+  "restart": "fresh-process copied-state and ledger equivalence with different command groupings",
+  "native": "staged ad-hoc signed development package; shared renderer validation, actual 1x/2x drawable ratios, contact draft/workflow/result readouts, save/open/resume",
+  "stop": "P4f checkpoint only; no scaling, new coupling, Desktop replacement, canonical adoption or release",
+  "qualification_amendment": "Initial frozen candidate tetrahedral_four refused convergence in first 1000-step batch. It is retained as an explicit exclusion/refusal; positive triangular case unchanged. No model/budget/tolerance change."
+}

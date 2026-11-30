@@ -1,0 +1,665 @@
+{
+  "schema": "particle_sim_corpus_v1",
+  "experiment": {
+    "schema": "particle_sim_experiment_v1",
+    "profile": "stokes_physics_sim_v1",
+    "name": "PhysicsSim airflow collector",
+    "coordinate_system": "right_handed_z_up_meters",
+    "timebase": {
+      "domain": "1",
+      "ticks_per_second": "100"
+    },
+    "step_ticks": "7",
+    "total_steps": "12",
+    "particles": [
+      {
+        "id": "1",
+        "material": "1",
+        "mass": "9.4247779607693797e-7",
+        "radius": "1e-6",
+        "position": [
+          "0.4",
+          "0.5",
+          "0.000001"
+        ],
+        "velocity": [
+          "0",
+          "0",
+          "0"
+        ]
+      }
+    ],
+    "gravity": [
+      "0",
+      "0",
+      "-0.2"
+    ],
+    "escape_box": {
+      "min": [
+        "0",
+        "0",
+        "0"
+      ],
+      "max": [
+        "1.95",
+        "2",
+        "2"
+      ]
+    },
+    "tracked_ids": [
+      "1"
+    ],
+    "planes": [
+      {
+        "id": "1",
+        "normal": [
+          "0",
+          "0",
+          "1"
+        ],
+        "offset": "0",
+        "restitution": "0.5",
+        "collector": "floor",
+        "capture_speed": "10"
+      }
+    ],
+    "airflow": {
+      "schema": "particle_sim_physics_sim_airflow_v1",
+      "analytical": {
+        "schema": "particle_sim_analytic_airflow_v1",
+        "law": "stokes_low_re_v1",
+        "viscosity": "0.050000000000000003",
+        "density": "1",
+        "origin": [
+          "0",
+          "0",
+          "0"
+        ],
+        "rotation": [
+          [
+            "1",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "1",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "1"
+          ]
+        ],
+        "gradient": [
+          [
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0"
+          ]
+        ],
+        "support": {
+          "min": [
+            "0",
+            "0",
+            "0"
+          ],
+          "max": [
+            "2",
+            "2",
+            "2"
+          ]
+        },
+        "solids": [],
+        "sampling": "hold",
+        "knots": [
+          {
+            "ticks": "0",
+            "velocity": [
+              "0",
+              "0",
+              "0"
+            ]
+          }
+        ],
+        "until_ticks": "600"
+      },
+      "source": {
+        "program": "physics_sim",
+        "profile": "periodic3d_unforced_v1",
+        "source_id": "ad903ab7276d5c29579de37996d34cf443236f71abb79094da6c41a2667a954c",
+        "build_id": "c6e07d2924bf765971bfa2781c8d97fd3a315a7d07bab3bc7259bef9d73b5265",
+        "run_id": "47ef482ea335cd8f85b210db52f14d467c4805e650af8e266c1ffb24b5fd3e1a",
+        "coordinate_system": "right_handed_z_up_meters",
+        "units": "si_m_kg_s",
+        "layout": "lower_mac_xyz",
+        "boundary": "periodic_xyz",
+        "obstacles": "none",
+        "sampling": "containing_cell_adjacent_faces",
+        "domain": "1",
+        "ticks_per_second": "100",
+        "grid": [
+          "4",
+          "4",
+          "4"
+        ],
+        "length": [
+          "2",
+          "2",
+          "2"
+        ],
+        "density": "1",
+        "viscosity": "0.050000000000000003",
+        "accepted": true,
+        "steady_reuse": true,
+        "history": [
+          {
+            "ticks": "0",
+            "sequence": "1",
+            "residual": "0",
+            "divergence": "0",
+            "payload_sha256": "006e50581784be37c60cd087ac312604ce459328ffa77dfa6ccec3825e2d95a9",
+            "faces": [
+              "0.10000000000000001;0.02;0",
+              "0.10000000000000001;0.02;0",
+              "0.10000000000000001;0.02;0",
+              "0.10000000000000001;0.02;0",
+              "0.10000000000000001;0.02;0",
+              "0.10000000000000001;0.02;0",
+              "0.10000000000000001;0.02;0",
+              "0.10000000000000001;0.02;0",
+              "0.10000000000000001;0.02;0",
+              "0.10000000000000001;0.02;0",
+              "0.10000000000000001;0.02;0",
+              "0.10000000000000001;0.02;0",
+              "0.10000000000000001;0.02;0",
+              "0.10000000000000001;0.02;0",
+              "0.10000000000000001;0.02;0",
+              "0.10000000000000001;0.02;0",
+              "0.10000000000000001;0.02;0",
+              "0.10000000000000001;0.02;0",
+              "0.10000000000000001;0.02;0",
+              "0.10000000000000001;0.02;0",
+              "0.10000000000000001;0.02;0",
+              "0.10000000000000001;0.02;0",
+              "0.10000000000000001;0.02;0",
+              "0.10000000000000001;0.02;0",
+              "0.10000000000000001;0.02;0",
+              "0.10000000000000001;0.02;0",
+              "0.10000000000000001;0.02;0",
+              "0.10000000000000001;0.02;0",
+              "0.10000000000000001;0.02;0",
+              "0.10000000000000001;0.02;0",
+              "0.10000000000000001;0.02;0",
+              "0.10000000000000001;0.02;0",
+              "0.10000000000000001;0.02;0",
+              "0.10000000000000001;0.02;0",
+              "0.10000000000000001;0.02;0",
+              "0.10000000000000001;0.02;0",
+              "0.10000000000000001;0.02;0",
+              "0.10000000000000001;0.02;0",
+              "0.10000000000000001;0.02;0",
+              "0.10000000000000001;0.02;0",
+              "0.10000000000000001;0.02;0",
+              "0.10000000000000001;0.02;0",
+              "0.10000000000000001;0.02;0",
+              "0.10000000000000001;0.02;0",
+              "0.10000000000000001;0.02;0",
+              "0.10000000000000001;0.02;0",
+              "0.10000000000000001;0.02;0",
+              "0.10000000000000001;0.02;0",
+              "0.10000000000000001;0.02;0",
+              "0.10000000000000001;0.02;0",
+              "0.10000000000000001;0.02;0",
+              "0.10000000000000001;0.02;0",
+              "0.10000000000000001;0.02;0",
+              "0.10000000000000001;0.02;0",
+              "0.10000000000000001;0.02;0",
+              "0.10000000000000001;0.02;0",
+              "0.10000000000000001;0.02;0",
+              "0.10000000000000001;0.02;0",
+              "0.10000000000000001;0.02;0",
+              "0.10000000000000001;0.02;0",
+              "0.10000000000000001;0.02;0",
+              "0.10000000000000001;0.02;0",
+              "0.10000000000000001;0.02;0",
+              "0.10000000000000001;0.02;0"
+            ]
+          }
+        ]
+      },
+      "expected": {
+        "source_id": "ad903ab7276d5c29579de37996d34cf443236f71abb79094da6c41a2667a954c",
+        "build_id": "c6e07d2924bf765971bfa2781c8d97fd3a315a7d07bab3bc7259bef9d73b5265",
+        "run_id": "47ef482ea335cd8f85b210db52f14d467c4805e650af8e266c1ffb24b5fd3e1a"
+      }
+    }
+  },
+  "steps": [
+    {
+      "name": "capabilities",
+      "op": "capabilities",
+      "args": {},
+      "expect": {
+        "ok": true,
+        "capabilities.checkpoint": "P6b",
+        "capabilities.physical_motion_supported": true
+      }
+    },
+    {
+      "name": "empty",
+      "op": "inspect",
+      "args": {},
+      "expect": {
+        "ok": true,
+        "experiment": null
+      }
+    },
+    {
+      "name": "validate",
+      "op": "validate",
+      "args": {
+        "experiment": "$experiment"
+      },
+      "expect": {
+        "ok": true,
+        "validation_scope": "descriptor_only"
+      }
+    },
+    {
+      "name": "replace",
+      "op": "replace",
+      "args": {
+        "experiment": "$experiment"
+      },
+      "expect": {
+        "ok": true,
+        "clock.latest.ticks": "0"
+      }
+    },
+    {
+      "name": "flow",
+      "op": "field_sample",
+      "args": {
+        "domain": "1",
+        "ticks": "0",
+        "position": [
+          "0.4",
+          "0.5",
+          "0.5"
+        ]
+      },
+      "expect": {
+        "ok": true,
+        "field_sample.velocity": [
+          "0.10000000000000001",
+          "0.02",
+          "0"
+        ]
+      }
+    },
+    {
+      "name": "read_initial",
+      "op": "particle_read",
+      "args": {
+        "id": "1"
+      },
+      "expect": {
+        "ok": true,
+        "particle.position": [
+          "0.40000000000000002",
+          "0.5",
+          "9.9999999999999995e-07"
+        ]
+      }
+    },
+    {
+      "name": "track_initial",
+      "op": "trajectory_read",
+      "args": {
+        "id": "1"
+      },
+      "expect": {
+        "ok": true,
+        "trajectory.event": "initial"
+      }
+    },
+    {
+      "name": "ledger_initial",
+      "op": "ledger",
+      "args": {},
+      "expect": {
+        "ok": true,
+        "ledger.counts.airborne": "1"
+      }
+    },
+    {
+      "name": "create",
+      "op": "particle_create",
+      "args": {
+        "particle": {
+          "material": "2",
+          "mass": "0.5",
+          "radius": "0.02",
+          "position": [
+            "0.4",
+            "0.7",
+            "0.5"
+          ],
+          "velocity": [
+            "0",
+            "0",
+            "0"
+          ]
+        },
+        "track": true
+      },
+      "expect": {
+        "ok": true,
+        "particle_id": "2"
+      }
+    },
+    {
+      "name": "remove",
+      "op": "particle_remove",
+      "args": {
+        "id": "2"
+      },
+      "expect": {
+        "ok": true
+      }
+    },
+    {
+      "name": "ledger_removed",
+      "op": "ledger",
+      "args": {},
+      "expect": {
+        "ok": true,
+        "ledger.counts.removed": "1",
+        "ledger.counts.created": "1"
+      }
+    },
+    {
+      "name": "scenario",
+      "op": "scenario_save",
+      "args": {
+        "path": "@output/scenario.psa"
+      },
+      "expect": {
+        "ok": true
+      }
+    },
+    {
+      "name": "step_three",
+      "op": "step",
+      "args": {
+        "steps": "3"
+      },
+      "expect": {
+        "ok": true,
+        "clock.latest.ticks": "21"
+      }
+    },
+    {
+      "name": "retry",
+      "retry_of": "step_three",
+      "expect": {
+        "ok": true,
+        "duplicate": true
+      }
+    },
+    {
+      "name": "copied",
+      "op": "observe",
+      "args": {
+        "generation": "1",
+        "sample": "1"
+      },
+      "expect": {
+        "ok": true,
+        "observation.ticks": "7"
+      }
+    },
+    {
+      "name": "run_four",
+      "op": "run",
+      "args": {
+        "steps": "4"
+      },
+      "expect": {
+        "ok": true,
+        "clock.latest.ticks": "49",
+        "clock.mode": "running"
+      }
+    },
+    {
+      "name": "running_refusal",
+      "op": "step",
+      "args": {
+        "steps": "1"
+      },
+      "expect": {
+        "ok": false,
+        "error": "pause_required"
+      }
+    },
+    {
+      "name": "pause",
+      "op": "pause",
+      "args": {},
+      "expect": {
+        "ok": true,
+        "clock.latest.ticks": "49"
+      }
+    },
+    {
+      "name": "checkpoint",
+      "op": "checkpoint_save",
+      "args": {
+        "path": "@output/checkpoint.psa"
+      },
+      "expect": {
+        "ok": true
+      }
+    },
+    {
+      "name": "inspect_checkpoint",
+      "op": "artifact_inspect",
+      "args": {
+        "path": "@output/checkpoint.psa"
+      },
+      "expect": {
+        "ok": true,
+        "checkpoint_compatible": true
+      }
+    },
+    {
+      "name": "complete",
+      "op": "step",
+      "args": {
+        "steps": "5"
+      },
+      "expect": {
+        "ok": true,
+        "clock.latest.ticks": "84",
+        "clock.mode": "complete"
+      }
+    },
+    {
+      "name": "result",
+      "op": "result_export",
+      "args": {
+        "path": "@output/result.psa"
+      },
+      "expect": {
+        "ok": true
+      }
+    },
+    {
+      "name": "inspect_result",
+      "op": "artifact_inspect",
+      "args": {
+        "path": "@output/result.psa"
+      },
+      "expect": {
+        "ok": true
+      }
+    },
+    {
+      "name": "reset",
+      "op": "reset",
+      "args": {},
+      "expect": {
+        "ok": true,
+        "clock.latest.ticks": "0",
+        "clock.latest.generation": "2"
+      }
+    },
+    {
+      "name": "open_scenario",
+      "op": "scenario_open",
+      "args": {
+        "path": "@output/scenario.psa",
+        "artifact_id": "$scenario.artifact.artifact_id"
+      },
+      "expect": {
+        "ok": true,
+        "clock.latest.ticks": "0",
+        "clock.latest.generation": "3"
+      }
+    },
+    {
+      "name": "resume",
+      "op": "checkpoint_open",
+      "args": {
+        "path": "@output/checkpoint.psa",
+        "artifact_id": "$inspect_checkpoint.artifact.artifact_id"
+      },
+      "expect": {
+        "ok": true,
+        "clock.latest.ticks": "49",
+        "clock.latest.generation": "4"
+      }
+    },
+    {
+      "name": "continued",
+      "op": "step",
+      "args": {
+        "steps": "5"
+      },
+      "expect": {
+        "ok": true,
+        "clock.latest.ticks": "84",
+        "clock.mode": "complete"
+      }
+    },
+    {
+      "name": "frozen",
+      "op": "result_open",
+      "args": {
+        "path": "@output/result.psa",
+        "artifact_id": "$inspect_result.artifact.artifact_id"
+      },
+      "expect": {
+        "ok": true,
+        "replay": true
+      }
+    },
+    {
+      "name": "frozen_refusal",
+      "op": "step",
+      "args": {
+        "steps": "1"
+      },
+      "expect": {
+        "ok": false,
+        "error": "frozen_result"
+      }
+    },
+    {
+      "name": "time",
+      "op": "time",
+      "args": {},
+      "expect": {
+        "ok": true,
+        "clock.latest.ticks": "84",
+        "clock.latest.seconds.numerator": "21",
+        "clock.latest.seconds.denominator": "25"
+      }
+    },
+    {
+      "name": "latest",
+      "op": "observe",
+      "args": {},
+      "expect": {
+        "ok": true,
+        "observation.ticks": "84",
+        "observation.generation": "5"
+      }
+    },
+    {
+      "name": "range_refusal",
+      "op": "step",
+      "args": {
+        "steps": "1025"
+      },
+      "expect": {
+        "ok": false,
+        "error": "step_count_range"
+      }
+    },
+    {
+      "name": "unsupported",
+      "op": "particle_pair_force",
+      "args": {},
+      "expect": {
+        "ok": false,
+        "error": "unsupported_operation"
+      }
+    },
+    {
+      "name": "final_particle",
+      "op": "particle_read",
+      "args": {
+        "id": "1"
+      },
+      "expect": {
+        "ok": true,
+        "particle.mass": "9.4247779607693802e-07"
+      }
+    },
+    {
+      "name": "deposited_ledger",
+      "op": "ledger",
+      "args": {},
+      "expect": {
+        "ok": true,
+        "ledger.counts.deposited": "1",
+        "ledger.counts.airborne": "0"
+      }
+    },
+    {
+      "name": "deposited_particle",
+      "op": "particle_read",
+      "args": {
+        "id": "1"
+      },
+      "expect": {
+        "ok": true,
+        "particle.status": "deposited",
+        "particle.collector_id": "1"
+      }
+    }
+  ]
+}

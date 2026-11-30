@@ -1,0 +1,42 @@
+{
+  "schema": "particle_sim_workbench_qualification_v1",
+  "profiles": [
+    "clock_only_v1",
+    "independent_gravity_v1",
+    "fixed_planes_v1",
+    "stokes_analytic_v1",
+    "stokes_physics_sim_v1"
+  ],
+  "workflow": [
+    "draft",
+    "validate",
+    "apply",
+    "scenario_save",
+    "step",
+    "pause",
+    "checkpoint_save",
+    "fresh_session_checkpoint_open",
+    "run_to_terminal",
+    "result_export",
+    "fresh_session_result_open",
+    "frozen_refusal"
+  ],
+  "limits": {
+    "particles": 4096,
+    "tracked_ids": 64,
+    "trajectory_entries": 256,
+    "observations": 4096,
+    "batch_steps": 1024,
+    "grid_cells": 512,
+    "command_json_nodes": 4096,
+    "command_bytes": 1048576
+  },
+  "rules": [
+    "No frame-driven model advance",
+    "Create-only explicit paths",
+    "Exact checkpoint engine match",
+    "Compare canonical observable state; ignore struct padding",
+    "Imported maximum descriptors may exceed command parser admission; refusal preserves state"
+  ],
+  "stop": "P3 complete; P4 unimplemented"
+}

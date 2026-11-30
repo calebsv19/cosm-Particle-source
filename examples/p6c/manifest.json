@@ -1,0 +1,260 @@
+{
+  "schema": "particle_sim_p6c_qualification_v1",
+  "p6a_manifest_sha256": "f16be18cc10cd0ad6d276bf3a18edf7bb8a58cc300d8d381b225890417386dae",
+  "gates": {
+    "residual_mps": 1e-08,
+    "penetration_m": 1e-09,
+    "quaternion_error": 1e-10,
+    "scaled_energy_balance": 1e-08,
+    "settled_speed_mps": 1e-08,
+    "settled_spin_radps": 1e-08,
+    "tail_steps": 500,
+    "settled_tail_drift_m": 1e-09,
+    "reference_m": 1e-08,
+    "relabel_state_error": 1e-08,
+    "static_force_N": 1e-06,
+    "static_torque_Nm": 1e-06,
+    "impulse_accounting_N": 1e-08,
+    "impulse_accounting_Nm": 1e-08,
+    "command_seconds": 10
+  },
+  "scope": {
+    "spheres": 8,
+    "constraints": 76,
+    "sweeps": 64,
+    "step_seconds": 0.001,
+    "law": "descriptor explicit; original four cold v6 unchanged; event floor v7 separately"
+  },
+  "cases": [
+    {
+      "name": "drop_floor",
+      "kind": "settled_floor",
+      "tier": "required",
+      "source_p6a": "drop_floor.json",
+      "source_sha256": "3e994ee69fce445443cd0dc54170146d688ae81673564ce1d53ecaa61454ac5a",
+      "file": "drop_floor.json",
+      "sha256": "3e994ee69fce445443cd0dc54170146d688ae81673564ce1d53ecaa61454ac5a",
+      "steps": 2000,
+      "law": "cold_unilateral_coulomb_plastic_0p1_v1"
+    },
+    {
+      "name": "drop_floor_relabel",
+      "kind": "settled_floor",
+      "tier": "required",
+      "equivalent_to": "drop_floor",
+      "physical_ids": {
+        "10": "1"
+      },
+      "file": "drop_floor_relabel.json",
+      "sha256": "bb77e912fd8276ac69ad5ce324c12e6b787cbacf5ef87bcd88cfefb878d87812",
+      "steps": 2000,
+      "law": "cold_unilateral_coulomb_plastic_0p1_v1"
+    },
+    {
+      "name": "drop_floor_perturb",
+      "kind": "settled_floor",
+      "tier": "required",
+      "perturbation": {
+        "common_x_m": 1e-05,
+        "common_lift_m": 1e-06,
+        "common_downward_velocity_mps": 0.001
+      },
+      "file": "drop_floor_perturb.json",
+      "sha256": "6cee5d7d966c58bf3eb5cc7d0147ee89bd037f212afcb60f6e9a319b4ca7b67f",
+      "steps": 2000,
+      "law": "cold_unilateral_coulomb_plastic_0p1_v1"
+    },
+    {
+      "name": "drop_column_three",
+      "kind": "settled_column",
+      "tier": "required",
+      "source_p6a": "drop_column_three.json",
+      "source_sha256": "61b6ba25d0169f7ee5fe41f28853ef68f92b1751f2a93feaf4a55c5a1a9a1063",
+      "file": "drop_column_three.json",
+      "sha256": "61b6ba25d0169f7ee5fe41f28853ef68f92b1751f2a93feaf4a55c5a1a9a1063",
+      "steps": 2000,
+      "law": "cold_unilateral_coulomb_plastic_0p1_v1"
+    },
+    {
+      "name": "drop_column_three_relabel",
+      "kind": "settled_column",
+      "tier": "required",
+      "equivalent_to": "drop_column_three",
+      "physical_ids": {
+        "30": "1",
+        "20": "2",
+        "10": "3"
+      },
+      "file": "drop_column_three_relabel.json",
+      "sha256": "bd9c590ccb107272320e754f5cf1f7d641c13d613341a8e1037c906312f90a3e",
+      "steps": 2000,
+      "law": "cold_unilateral_coulomb_plastic_0p1_v1"
+    },
+    {
+      "name": "drop_column_three_perturb",
+      "kind": "settled_column",
+      "tier": "required",
+      "perturbation": {
+        "common_x_m": 1e-05,
+        "common_lift_m": 1e-06,
+        "common_downward_velocity_mps": 0.001
+      },
+      "file": "drop_column_three_perturb.json",
+      "sha256": "260a5ee503b07b18ccb76c529dd612e01c79dc77eaaf6d3d34b243c7bdca2f6c",
+      "steps": 2000,
+      "law": "cold_unilateral_coulomb_plastic_0p1_v1"
+    },
+    {
+      "name": "drop_tetra_four",
+      "kind": "settled_cluster",
+      "tier": "required",
+      "source_p6a": "drop_tetra_four.json",
+      "source_sha256": "1b96c9960355520ca203db68170e55d6d223d7c643ece2fe162edf84409e9e25",
+      "file": "drop_tetra_four.json",
+      "sha256": "1b96c9960355520ca203db68170e55d6d223d7c643ece2fe162edf84409e9e25",
+      "steps": 2000,
+      "law": "cold_unilateral_coulomb_plastic_0p1_v1"
+    },
+    {
+      "name": "drop_tetra_four_relabel",
+      "kind": "settled_cluster",
+      "tier": "required",
+      "equivalent_to": "drop_tetra_four",
+      "physical_ids": {
+        "40": "1",
+        "30": "2",
+        "20": "3",
+        "10": "4"
+      },
+      "file": "drop_tetra_four_relabel.json",
+      "sha256": "7ba67296af2094559136cabefc500967a40bc48e4d8758253a4897a791eb5398",
+      "steps": 2000,
+      "law": "cold_unilateral_coulomb_plastic_0p1_v1"
+    },
+    {
+      "name": "drop_tetra_four_perturb",
+      "kind": "settled_cluster",
+      "tier": "required",
+      "perturbation": {
+        "common_x_m": 1e-05,
+        "common_lift_m": 1e-06,
+        "common_downward_velocity_mps": 0.001
+      },
+      "file": "drop_tetra_four_perturb.json",
+      "sha256": "5e9fdc7f9e1dafbe54c59b166ec007492fccbc1c2b581e6cf25d5b1d9ae49e77",
+      "steps": 2000,
+      "law": "cold_unilateral_coulomb_plastic_0p1_v1"
+    },
+    {
+      "name": "drop_two_tetra_eight",
+      "kind": "settled_cluster",
+      "tier": "required",
+      "source_p6a": "drop_two_tetra_eight.json",
+      "source_sha256": "2ce766618b116c9f8e0133ffd319ef3a4f53b15c2ee716c3f67d99c8458fe313",
+      "file": "drop_two_tetra_eight.json",
+      "sha256": "2ce766618b116c9f8e0133ffd319ef3a4f53b15c2ee716c3f67d99c8458fe313",
+      "steps": 2000,
+      "law": "cold_unilateral_coulomb_plastic_0p1_v1"
+    },
+    {
+      "name": "drop_two_tetra_eight_relabel",
+      "kind": "settled_cluster",
+      "tier": "required",
+      "equivalent_to": "drop_two_tetra_eight",
+      "physical_ids": {
+        "80": "1",
+        "70": "2",
+        "60": "3",
+        "50": "4",
+        "40": "5",
+        "30": "6",
+        "20": "7",
+        "10": "8"
+      },
+      "file": "drop_two_tetra_eight_relabel.json",
+      "sha256": "7914ee7389706711f0b6558830e9b73aa7db24b9ae5489ddbe1d498e8efb81dd",
+      "steps": 2000,
+      "law": "cold_unilateral_coulomb_plastic_0p1_v1"
+    },
+    {
+      "name": "drop_two_tetra_eight_perturb",
+      "kind": "settled_cluster",
+      "tier": "required",
+      "perturbation": {
+        "common_x_m": 1e-05,
+        "common_lift_m": 1e-06,
+        "common_downward_velocity_mps": 0.001
+      },
+      "file": "drop_two_tetra_eight_perturb.json",
+      "sha256": "1bf00913c1d2bd17d875fadb88f17d5d0ad7c6b9a8a06549fc0e547c24f73397",
+      "steps": 2000,
+      "law": "cold_unilateral_coulomb_plastic_0p1_v1"
+    },
+    {
+      "name": "floor_velocity_kick",
+      "kind": "rolling_velocity",
+      "tier": "control",
+      "file": "floor_velocity_kick.json",
+      "sha256": "27c9c07241d2a87404c3f0595402dd3045b1a5b451bbaadc58cb533472e51ce4",
+      "steps": 5000,
+      "law": "cold_unilateral_coulomb_plastic_0p1_v1"
+    },
+    {
+      "name": "floor_spin_kick",
+      "kind": "rolling_spin",
+      "tier": "control",
+      "file": "floor_spin_kick.json",
+      "sha256": "259637e267082384e566a2d2d1f34d6c6dbbab6a82d26701e9be2678e0f15cd7",
+      "steps": 5000,
+      "law": "cold_unilateral_coulomb_plastic_0p1_v1"
+    },
+    {
+      "name": "tetra_original",
+      "kind": "supported_control",
+      "tier": "control",
+      "file": "tetra_original.json",
+      "sha256": "392b114f635f2c452ac7e2063a0efb700022072e9bcb6f1cca1b33f2b169fbcb",
+      "steps": 2000,
+      "law": "cold_unilateral_coulomb_plastic_0p1_v1"
+    },
+    {
+      "name": "event_drop_floor",
+      "kind": "settled_floor",
+      "tier": "event_control",
+      "file": "event_drop_floor.json",
+      "sha256": "9978c84a06e8009e5417aa58ec9f798ed63eb3f42781c955dab75604c1206c4b",
+      "steps": 2000,
+      "law": "event_resolved_frictionless_plastic_0p1_v1"
+    },
+    {
+      "name": "event_nonuniform_column",
+      "kind": "unsupported",
+      "tier": "probe",
+      "expected_error": "event_nonuniform_acceleration",
+      "file": "event_nonuniform_column.json",
+      "sha256": "7fd3d1c7494c1eccfe201fdb681961847c32d70a8d91b7dfe37d6f4f1cbaebcd",
+      "steps": 2000,
+      "law": "event_resolved_frictionless_plastic_0p1_v1"
+    },
+    {
+      "name": "one_sweep_tetra",
+      "kind": "unsupported",
+      "tier": "probe",
+      "expected_error": "rest_convergence",
+      "file": "one_sweep_tetra.json",
+      "sha256": "3d3ea5734671a566f6b5e4621e2c284e71b8485b2d05cbe61d192abf735e9429",
+      "steps": 2000,
+      "law": "cold_unilateral_coulomb_plastic_0p1_v1"
+    },
+    {
+      "name": "event_friction_refusal",
+      "kind": "unsupported",
+      "tier": "admission_probe",
+      "expected_error": "event_friction_unsupported",
+      "file": "event_friction_refusal.json",
+      "sha256": "953d53c23c5f18dd7033bc3ca4eb0106a6c633bf13f01957e4e9562d3ffa5b19",
+      "steps": 2000,
+      "law": "event_resolved_frictionless_plastic_0p1_v1"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+Collide contact source export for Particle
+Copyright (c) 2026 Caleb S. V.
+
+The Apache License, Version 2.0, applies to the 27 first-party source files
+listed in MANIFEST.json. The included LICENSE provides the terms.
+
+Collide source parent: 245f97ec5960018c0b7f6105f59ab5708bfe0d5c.
+The frozen solver candidate modifies these paths relative to that parent:
+  src/physics/rigid3d/rigid_convex_manifold_solver_3d.c
+  src/physics/rigid3d/rigid_convex_manifold_solver_3d.h
+The export also contains generated/manifold_validate.c, a validator extracted
+from Collide's pinned convex manifold source.
+
+The four separately sourced shared type headers come from public fabriC.
+Their upstream terms and notices apply.
+https://github.com/calebsv19/cosm-fabriC/blob/ba91a3b4f5f0df4f980af5541c99b6a0328b8255/NOTICE

@@ -1,0 +1,7 @@
+{
+  "particle_version": "0.1.1",
+  "particle_base_commit": "26c16fc6baaf8530e2a8e3733c7b1dcc8b2425bd",
+  "fabric_commit": "ba91a3b4f5f0df4f980af5541c99b6a0328b8255",
+  "contact_source_archive": "third_party/collide-contact/particle-collide-contact-v0.1.1-apache-2.0.tar.gz",
+  "contact_source_sha256": "ebfd46d69eb5a88a378fbe86cbec06fb38de2c5e1797290fb2caf2b849192d97"
+}

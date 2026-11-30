@@ -1,0 +1,9 @@
+{
+  "schema": "particle_sim_p5c_refusal_v1",
+  "file": "late_oblique.json",
+  "sha256": "8238b996c81bc20858180f01170cf3f83b20fc1180fc98cef7a9ad18a6cbd8cc",
+  "successful_prefix_steps": 5000,
+  "failed_step": 5001,
+  "error": "rest_arrival_unresolved",
+  "purpose": "late physical failure preserves complete rolled-over clock/trajectory/ledger and supports checkpoint refusal replay"
+}

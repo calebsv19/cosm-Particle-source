@@ -1,0 +1,194 @@
+{
+  "schema": "particle_sim_p6a_dynamic_envelope_v1",
+  "law_baseline": "cold_unilateral_coulomb_plastic_0p1_v1",
+  "scope": {
+    "bodies": 8,
+    "constraints": 76,
+    "sweeps": 64,
+    "dt_seconds": 0.001,
+    "airflow": false,
+    "warm_history": false,
+    "multipoint": false
+  },
+  "gates": {
+    "residual_mps": 1e-08,
+    "penetration_m": 1e-09,
+    "quaternion_error": 1e-10,
+    "scaled_energy_balance": 1e-08,
+    "analytical_position_m": 1e-08,
+    "analytical_velocity_mps": 1e-08,
+    "scaled_momentum": 1e-08,
+    "settled_speed_mps": 1e-08,
+    "settled_spin_radps": 1e-08,
+    "public_command_seconds": 10,
+    "arrival_time_bracket_s": 1e-12
+  },
+  "rules": {
+    "p6a": "Diagnose all cases and independent references without production repair. Future-required failures are evidence, not waived gates.",
+    "future_required": "All P6b/P6c cases must pass their frozen references and generic gates before that later boundary completes; no promotion by mere solver success.",
+    "probe": "May refuse atomically; accepted output must be classified against reference. Never silently count a mismatch as qualified.",
+    "law": "Continuous impact reference is a prospective arrival contract, distinct from current speculative whole-tick timing. P6b must explicitly resolve/version temporal semantics before runtime activation; do not silently reinterpret saved baseline law."
+  },
+  "cases": [
+    {
+      "name": "touch_equal_elastic",
+      "boundary": "P6b",
+      "reference": "isolated_pair",
+      "steps": 4,
+      "file": "touch_equal_elastic.json",
+      "sha256": "01cd32cac2fe367fa6e26f705174eac6695cd66672be7eabe555205641899a66"
+    },
+    {
+      "name": "gap_equal_elastic",
+      "boundary": "P6b",
+      "reference": "isolated_pair",
+      "steps": 4,
+      "file": "gap_equal_elastic.json",
+      "sha256": "f9c2a1ca7a3e8781295ea3e03307f8ab4f5b5ff865d873e39db00928ef049948"
+    },
+    {
+      "name": "gap_unequal_lossy",
+      "boundary": "P6b",
+      "reference": "isolated_pair",
+      "steps": 4,
+      "file": "gap_unequal_lossy.json",
+      "sha256": "c848b133f66e0dabe7afd23858d5dd3f5e658e1f5ad1bbad67f67cc610fb5027"
+    },
+    {
+      "name": "gap_equal_plastic",
+      "boundary": "P6b",
+      "reference": "isolated_pair",
+      "steps": 4,
+      "file": "gap_equal_plastic.json",
+      "sha256": "3ffc0a3f5cb26264a47edea2b861b955f0fb3f89d8c5ebc852ee7ae199efdd41"
+    },
+    {
+      "name": "gap_oblique_frictionless",
+      "boundary": "P6b",
+      "reference": "isolated_pair",
+      "steps": 4,
+      "file": "gap_oblique_frictionless.json",
+      "sha256": "480a47736427e7d3d46e9467b59097d37eb17b05659dc24699e17e25f117ddc9"
+    },
+    {
+      "name": "plane_touch_lossy",
+      "boundary": "P6b",
+      "reference": "isolated_plane",
+      "steps": 4,
+      "file": "plane_touch_lossy.json",
+      "sha256": "5d933e63bbb5651cfc167e27fa227a56c823b15784be433169708cc185e43600"
+    },
+    {
+      "name": "plane_gap_lossy",
+      "boundary": "P6b",
+      "reference": "isolated_plane",
+      "steps": 4,
+      "file": "plane_gap_lossy.json",
+      "sha256": "8bbe042fc1d8e93164c709a36ab3b9a3c26f142bedd9fc132fd2e102d6bd0ebf"
+    },
+    {
+      "name": "separating_near_miss",
+      "boundary": "P6b",
+      "reference": "isolated_pair",
+      "steps": 200,
+      "file": "separating_near_miss.json",
+      "sha256": "73eff77c1630140bd036ec5798b5d3d6d5ea9d16f1b68a0c7c6b143a587412a1"
+    },
+    {
+      "name": "late_oblique",
+      "boundary": "P6b",
+      "reference": "isolated_pair",
+      "steps": 6000,
+      "file": "late_oblique.json",
+      "sha256": "e04168007d62279b01504a5aa55fd341ec845a0eb0e8bf7c15477121aa1b084a"
+    },
+    {
+      "name": "pair_arrival_on_floor",
+      "boundary": "P6b",
+      "reference": "pair_on_floor",
+      "steps": 20,
+      "file": "pair_arrival_on_floor.json",
+      "sha256": "33dad72149071391c6158962ff6f264b23bd6521e59f3edff1e5cf28d742a85b"
+    },
+    {
+      "name": "drop_floor",
+      "boundary": "P6c",
+      "reference": "settled_floor",
+      "steps": 2000,
+      "file": "drop_floor.json",
+      "sha256": "3e994ee69fce445443cd0dc54170146d688ae81673564ce1d53ecaa61454ac5a"
+    },
+    {
+      "name": "drop_column_three",
+      "boundary": "P6c",
+      "reference": "settled_column",
+      "steps": 2000,
+      "file": "drop_column_three.json",
+      "sha256": "61b6ba25d0169f7ee5fe41f28853ef68f92b1751f2a93feaf4a55c5a1a9a1063"
+    },
+    {
+      "name": "drop_tetra_four",
+      "boundary": "P6c",
+      "reference": "settled_cluster",
+      "steps": 2000,
+      "file": "drop_tetra_four.json",
+      "sha256": "1b96c9960355520ca203db68170e55d6d223d7c643ece2fe162edf84409e9e25"
+    },
+    {
+      "name": "drop_two_tetra_eight",
+      "boundary": "P6c",
+      "reference": "settled_cluster",
+      "steps": 2000,
+      "file": "drop_two_tetra_eight.json",
+      "sha256": "2ce766618b116c9f8e0133ffd319ef3a4f53b15c2ee716c3f67d99c8458fe313"
+    },
+    {
+      "name": "exact_grazing",
+      "boundary": "probe",
+      "reference": "isolated_pair",
+      "steps": 200,
+      "file": "exact_grazing.json",
+      "sha256": "8cf45c231b81c22301b1ad578fe6af59e6c3af4946d6bf844671ce6dc84185f2"
+    },
+    {
+      "name": "tick_endpoint_elastic",
+      "boundary": "probe",
+      "reference": "isolated_pair",
+      "steps": 4,
+      "file": "tick_endpoint_elastic.json",
+      "sha256": "05e573c78e3b259a5323ce0afd0d137bf135a09017fbc3f5fe5ba6c20d34a80b"
+    },
+    {
+      "name": "relabel_oblique",
+      "boundary": "probe",
+      "reference": "isolated_pair",
+      "steps": 4,
+      "file": "relabel_oblique.json",
+      "sha256": "bee9f8d05a3e2b73083e043bf0544f768b7ecfaad935c26b939a6088192a40f3"
+    },
+    {
+      "name": "frictional_oblique_arrival",
+      "boundary": "probe",
+      "reference": "envelope_only",
+      "steps": 100,
+      "file": "frictional_oblique_arrival.json",
+      "sha256": "42cd8df4c5ea1cdf8306bfe26ea25166742a944843793624aa1a66e74b05b27d"
+    },
+    {
+      "name": "p5_tetra_control",
+      "boundary": "regression",
+      "reference": "p5_reference",
+      "steps": 2000,
+      "file": "p5_tetra_control.json",
+      "sha256": "632ad49135a4ccf5b1daafac8f560a9ea91152b582bda928ecfff1041d8936f1"
+    },
+    {
+      "name": "p5_rolling_control",
+      "boundary": "regression",
+      "reference": "p5_reference",
+      "steps": 2000,
+      "file": "p5_rolling_control.json",
+      "sha256": "b9b4ee8239d2161ab8c4447caa16eba77bd179a9275b13140b218829a6809876"
+    }
+  ]
+}

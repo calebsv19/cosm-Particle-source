@@ -1,0 +1,19 @@
+{
+  "schema": "particle_sim_command_v1",
+  "op": "validate",
+  "args": {
+    "experiment": {
+      "schema": "particle_sim_experiment_v1",
+      "profile": "clock_only_v1",
+      "name": "Clock descriptor",
+      "coordinate_system": "right_handed_z_up_meters",
+      "timebase": {
+        "domain": "1",
+        "ticks_per_second": "1000"
+      },
+      "step_ticks": "1",
+      "total_steps": "1000",
+      "particles": []
+    }
+  }
+}

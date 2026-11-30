@@ -1,0 +1,350 @@
+{
+  "schema": "particle_sim_corpus_v1",
+  "experiment": {
+    "schema": "particle_sim_experiment_v1",
+    "profile": "sphere_contact_friction_v1",
+    "name": "Contact support and rolling",
+    "coordinate_system": "right_handed_z_up_meters",
+    "timebase": {
+      "domain": "1",
+      "ticks_per_second": "1000"
+    },
+    "step_ticks": "1",
+    "total_steps": "84",
+    "gravity": [
+      "0",
+      "0",
+      "-9.81"
+    ],
+    "escape_box": {
+      "min": [
+        "-10",
+        "-10",
+        "-10"
+      ],
+      "max": [
+        "10",
+        "10",
+        "10"
+      ]
+    },
+    "tracked_ids": [
+      "1"
+    ],
+    "particles": [
+      {
+        "id": "1",
+        "material": "1",
+        "mass": "1",
+        "radius": "0.125",
+        "position": [
+          "0",
+          "0",
+          "0.125"
+        ],
+        "velocity": [
+          "0.05",
+          "0",
+          "0"
+        ]
+      }
+    ],
+    "planes": [
+      {
+        "id": "1",
+        "normal": [
+          "0",
+          "0",
+          "1"
+        ],
+        "offset": "0",
+        "restitution": "0",
+        "collector": "",
+        "capture_speed": "0"
+      }
+    ],
+    "contact": {
+      "law": "cold_unilateral_coulomb_plastic_0p1_v1",
+      "restitution": "0",
+      "friction": "0.5",
+      "sweeps": "64",
+      "constraint_capacity": "76",
+      "angular": [
+        {
+          "id": "1",
+          "omega": [
+            "0",
+            "0",
+            "0"
+          ],
+          "orientation": [
+            "1",
+            "0",
+            "0",
+            "0"
+          ]
+        }
+      ]
+    }
+  },
+  "steps": [
+    {
+      "name": "capabilities",
+      "op": "capabilities",
+      "args": {},
+      "expect": {
+        "ok": true
+      }
+    },
+    {
+      "name": "validate",
+      "op": "validate",
+      "args": {
+        "experiment": "$experiment"
+      },
+      "expect": {
+        "ok": true
+      }
+    },
+    {
+      "name": "replace",
+      "op": "replace",
+      "args": {
+        "experiment": "$experiment"
+      },
+      "expect": {
+        "ok": true
+      }
+    },
+    {
+      "name": "inspect",
+      "op": "inspect",
+      "args": {},
+      "expect": {
+        "ok": true
+      }
+    },
+    {
+      "name": "time",
+      "op": "time",
+      "args": {},
+      "expect": {
+        "ok": true
+      }
+    },
+    {
+      "name": "observe",
+      "op": "observe",
+      "args": {},
+      "expect": {
+        "ok": true
+      }
+    },
+    {
+      "name": "particle",
+      "op": "particle_read",
+      "args": {
+        "id": "1"
+      },
+      "expect": {
+        "ok": true
+      }
+    },
+    {
+      "name": "trajectory",
+      "op": "trajectory_read",
+      "args": {
+        "id": "1"
+      },
+      "expect": {
+        "ok": true
+      }
+    },
+    {
+      "name": "ledger",
+      "op": "ledger",
+      "args": {},
+      "expect": {
+        "ok": true
+      }
+    },
+    {
+      "name": "scenario",
+      "op": "scenario_save",
+      "args": {
+        "path": "@output/scenario.psa"
+      },
+      "expect": {
+        "ok": true
+      }
+    },
+    {
+      "name": "run",
+      "op": "run",
+      "args": {
+        "steps": "13"
+      },
+      "expect": {
+        "ok": true
+      }
+    },
+    {
+      "name": "pause",
+      "op": "pause",
+      "args": {},
+      "expect": {
+        "ok": true
+      }
+    },
+    {
+      "name": "step",
+      "op": "step",
+      "args": {
+        "steps": "1"
+      },
+      "expect": {
+        "ok": true
+      }
+    },
+    {
+      "name": "checkpoint",
+      "op": "checkpoint_save",
+      "args": {
+        "path": "@output/checkpoint.psa"
+      },
+      "expect": {
+        "ok": true
+      }
+    },
+    {
+      "name": "artifact_inspect",
+      "op": "artifact_inspect",
+      "args": {
+        "path": "@output/checkpoint.psa"
+      },
+      "expect": {
+        "ok": true
+      }
+    },
+    {
+      "name": "checkpoint_open",
+      "op": "checkpoint_open",
+      "args": {
+        "path": "@output/checkpoint.psa",
+        "artifact_id": "$checkpoint.artifact.artifact_id"
+      },
+      "expect": {
+        "ok": true
+      }
+    },
+    {
+      "name": "finish",
+      "op": "run",
+      "args": {
+        "steps": "1024"
+      },
+      "expect": {
+        "ok": true
+      }
+    },
+    {
+      "name": "result",
+      "op": "result_export",
+      "args": {
+        "path": "@output/result.psa"
+      },
+      "expect": {
+        "ok": true
+      }
+    },
+    {
+      "name": "result_open",
+      "op": "result_open",
+      "args": {
+        "path": "@output/result.psa",
+        "artifact_id": "$result.artifact.artifact_id"
+      },
+      "expect": {
+        "ok": true
+      }
+    },
+    {
+      "name": "frozen_refusal",
+      "op": "step",
+      "args": {
+        "steps": "1"
+      },
+      "expect": {
+        "ok": false,
+        "error": "frozen_result"
+      }
+    },
+    {
+      "name": "scenario_open",
+      "op": "scenario_open",
+      "args": {
+        "path": "@output/scenario.psa",
+        "artifact_id": "$scenario.artifact.artifact_id"
+      },
+      "expect": {
+        "ok": true
+      }
+    },
+    {
+      "name": "reset",
+      "op": "reset",
+      "args": {},
+      "expect": {
+        "ok": true
+      }
+    },
+    {
+      "name": "create_refusal",
+      "op": "particle_create",
+      "args": {
+        "particle": {
+          "material": "1",
+          "mass": "1",
+          "radius": "0.125",
+          "position": [
+            "0",
+            "0",
+            "0.125"
+          ],
+          "velocity": [
+            "0.05",
+            "0",
+            "0"
+          ]
+        },
+        "track": true
+      },
+      "expect": {
+        "ok": false,
+        "error": "contact_authored_population"
+      }
+    },
+    {
+      "name": "remove_refusal",
+      "op": "particle_remove",
+      "args": {
+        "id": "1"
+      },
+      "expect": {
+        "ok": false,
+        "error": "contact_authored_population"
+      }
+    },
+    {
+      "name": "bad_step",
+      "op": "step",
+      "args": {
+        "steps": "1025"
+      },
+      "expect": {
+        "ok": false,
+        "error": "step_count_range"
+      }
+    }
+  ]
+}
